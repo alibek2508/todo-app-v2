@@ -1,0 +1,49 @@
+.todo {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	padding: 5px;
+	margin-top: 7px;
+	border-radius: 5px;
+	border: none;
+	color: black;
+	background: white;
+}
+.todoIcon {
+	font-size: 1.5rem;
+	color: rgb(2, 104, 2);
+	margin-right: 5px;
+}
+.todoDeleteIcon {
+	font-size: 1.5rem;
+	color: gray;
+	margin-right: 5px;
+	cursor: pointer;
+	transition: 0.3s;
+}
+.todoDeleteIcon:hover {
+	color: rgb(161, 51, 4);
+	transform: scale(1.2);
+}
+.todoCheckIcon {
+	font-size: 1.5rem;
+	color: gray;
+	margin-right: 5px;
+	cursor: pointer;
+	transition: 0.3s;
+}
+.todoCheckIcon:hover {
+	color: rgb(2, 104, 2);
+	transform: scale(1.2);
+}
+.isCompleted {
+	background: transparent;
+	color: gray;
+	border: 1px solid gray;
+}
+.isCompleted h2,
+.isCompleted .todoIcon,
+.isCompleted .todoDeleteIcon,
+.isCompleted .todoCheckIcon {
+	color: gray;
+}
